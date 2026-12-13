@@ -2,9 +2,9 @@
 cask "irori" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.6.0"
-  sha256 arm:   "e4756866624833c74c980eee105e049bb0d2cbee7b704ed553df83503b64752b",
-         intel: "b284c278aef70aafbfbcff4c23861e2b09e2441537009ebf018a708d813975a0"
+  version "1.6.5"
+  sha256 arm:   "bf25870deb5cf926eb6893155220f5e4c80fc8e3f8c185b2437fdc2be3ad6bb6",
+         intel: "440882b307fe321c74e413d977ebeec6abaae7104c8c7c0516e73cc609ca4878"
 
   url "https://github.com/irori-app/irori/releases/download/v#{version}/Irori-#{version}-macos-#{arch}.dmg"
   name "Irori"
